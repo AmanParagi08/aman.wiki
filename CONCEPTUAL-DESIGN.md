@@ -7,12 +7,44 @@ In recent years white board has become a crucial element at almost every educati
 |1.|Electrical power|Heat|
 |2.|switch|Cleaning the whiteboard|
 
+# BLACK BOX REPRESENTATION OF THE MODEL
+
+
+
+
+
 
 ## LIST OF FUNCTIONS:
 
 ### 1.Cleaning the whiteboard.
 ### 2.Switch operated.
-### 3.Indication of completion. 
+### 3.Indication of completion.
+
+
+
+# FUNCTIONAL TREE
+
+
+
+
+
+
+
+
+# GLASS BOX REPRESENTATION OF THE MODEL IN TERMS OF REQUIREMENT WITH RESPECT TO USER ACTIONS 
+
+
+
+
+
+
+
+# Morphological Chart
+||FUNCTION|MEAN 1|MEAN 2|MEAN 3|
+|--|--|--|--|--|
+|1.|CLEANING WHITEBOARD|CLOTH|SPONGE|WIPERS|
+|2.|INTERACTION WITH MACHINE|SWITCH|MANUAL|REMOTE|
+|4.|INDICATION OF COMPLETION|LED|BEEP SOUND|VIBRATION|
 
 
 
