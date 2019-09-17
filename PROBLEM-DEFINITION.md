@@ -1,6 +1,5 @@
 
-# NEED STATEMENT:-
-## WHITE BOARD CLEANER
+# NEED STATEMENT:- WHITE BOARD CLEANER
 
 ## CASE STUDY:-
 ### 1.NEED STATEMENT:”WHITE BOARD CLEANER”.
@@ -53,15 +52,15 @@
 ## Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem definition is formulated as follows:
 
 ### Problem definition version 1.1 
-Design an automatic, user friendly, switch operated and portable white board cleaner.
+### Design an automatic, user friendly, switch operated and portable white board cleaner.
 
 ## 1.3	 Identify constraints
-|1.|	maximum cost  of the machine- 4000/-|
-|2.|	size: height- 3 to 4 ft, weight- 2 to 3 kgs.|
+### 1.maximum cost  of the machine- 4000/-
+### 2.size: height- 3 to 4 ft, weight- 2 to 3 kgs.
 
 
 ### Problem definition version 1.2:
-            Design an automatic, user friendly, switch operated and portable white board cleaner with cost not exceeding 4000 rupees with height 3 to 4 ft and weighing around 2 to 3 kgs.
+### Design an automatic, user friendly, switch operated and portable white board cleaner with cost not exceeding 4000 rupees with height 3 to 4 ft and weighing around 2 to 3 kgs.
 
 
 
@@ -70,7 +69,7 @@ Design an automatic, user friendly, switch operated and portable white board cle
 ### 2.cleaning the white board
 
 ### Problem definition version 1.3:
-  Design an automatic, user friendly, switch operated and portable white board cleaner with cost not exceeding 4000 rupees, with height 3 to 4 ft and weighing around 2 to 3 kgs glowing led lights as an indication of completion and  cleaning the complete board.
+### Design an automatic, user friendly, switch operated and portable white board cleaner with cost not exceeding 4000 rupees, with height 3 to 4 ft and weighing around 2 to 3 kgs glowing led lights as an indication of completion and  cleaning the complete board.
 
 
 
