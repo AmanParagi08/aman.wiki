@@ -16,7 +16,7 @@
 |5.|What will be the cost?|4000/-|C|			
 |6.|Dimensions of the board?|3ft x 4ft|C| 			
 |7.|Type of materials used for machine?|Metal, cloth, plastic|			
-|8.|Interaction with device?|switch|O|		
+|8.|Interaction with device?|switch|O&F|		
 |9.|Indication for the completion?|Led notification|F|	
 
 ### 1.1 IDENTIFY CLIENTS OBJECTIVES
