@@ -10,7 +10,7 @@ In recent years white board has become a crucial element at almost every educati
 # BLACK BOX REPRESENTATION OF THE MODEL
 
 
-
+![](https://github.com/AmanParagi08/aman/blob/master/black%20box.jpg)
 
 
 
