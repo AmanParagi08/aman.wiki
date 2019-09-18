@@ -1,5 +1,5 @@
 ## PROBLEM DEFINITION:
-In recent years white board has become a crucial element at almost every educational institute. They are large in size,for that reason it really long and tedious method to erase the writings from the board with duster manually. It breaks of both lectures and students. An automatic whiteboard cleaner can solve these problems. An automatic whiteboard will reduce time and also effort.
+Design an automatic, user friendly, switch operated and portable white board cleaner with cost not exceeding 4000 rupees, with height 3 to 4 ft and weighing around 2 to 3 kgs glowing led lights as an indication of completion and  cleaning the complete board.
 
 ## LIST OF INPUTS AND OUTPUTS OF MACHINE
 ||INPUTS|OUTPUTS|
