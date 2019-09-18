@@ -35,7 +35,7 @@ In recent years white board has become a crucial element at almost every educati
 
 
 
-
+![](https://github.com/AmanParagi08/aman/blob/master/Screenshot%20(2).png)
 
 
 
