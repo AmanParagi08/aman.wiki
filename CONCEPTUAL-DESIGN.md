@@ -25,7 +25,7 @@ In recent years white board has become a crucial element at almost every educati
 # FUNCTIONAL TREE
 
 
-
+![](https://github.com/AmanParagi08/aman/blob/master/FUNCTIONAL%20TREE.jpg)
 
 
 
